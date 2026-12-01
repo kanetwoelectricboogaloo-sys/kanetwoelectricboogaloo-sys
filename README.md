@@ -33,7 +33,7 @@ I'm big into DC right now! specifically Bruce Wayne.
 
 I'm American, I speak English and SOME Russian, I'm good but not fluent! I'm single but not really interesting in online relationships unless I really like someone. So please, if I don't know you in real life don't try and like get with me or some shit unless I know you well (I've had too many bad online dating experiences to do any of that again.) 
 
-I like to talk about anything comics, I'm a hard core feminist but not a TERF, I love trans people. If you come off even slightly misogynistic then I'm blocking you. 
+ I'm a hard core feminist but not a TERF, I love trans people. If you come off even slightly misogynistic then I'm blocking you. 
 
 I might make a suggestive or flirtatious joke often but I'm almost never serious.
 
