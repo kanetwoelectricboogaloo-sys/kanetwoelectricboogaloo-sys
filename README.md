@@ -55,7 +55,7 @@ I spend a lot of my time reading, drawing, writing, listening to music, and talk
 <tr>
 <td width="50%" valign="top">
 
-<h3><i>♡ more about me</i></h3>
+<h3><i>♡ READ BEFORE INTERACTING</i></h3>
 
 <details>
 <summary><b>♡ ABOUT ME & DNI — click to expand</b></summary>
