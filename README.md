@@ -9,8 +9,7 @@ personal corner of the internet ♡.
 <td width="38%" valign="top">
 <img src="https://github.com/kanetwoelectricboogaloo-sys/BRUCIEWOOSIE/blob/main/bruce%20wayne%20(2).jpg?raw=true" width="100%" 
 
-I don't want to put another image here.
-blahblahblahblah this is an empty space
+IDK HOW TO MAKE THIS IMAGE SMALLER
 
 </td>
 </tr>
