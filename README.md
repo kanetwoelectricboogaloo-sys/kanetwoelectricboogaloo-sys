@@ -12,7 +12,7 @@ personal corner of the internet ♡.
 I don't want to put another image here.
 blahblahblahblah this is an empty space
  
- alt="Profile artwork">
+
 </td>
 <td width="62%" valign="top">
 
