@@ -57,25 +57,30 @@ I spend a lot of my time reading, drawing, writing, listening to music, and talk
 
 <h3><i>♡ more about me</i></h3>
 
-
 <details>
-<summary>♡ more about me & DNI — click to expand</summary>
+<summary><b>♡ ABOUT ME & DNI — click to expand</b></summary>
 
-<!-- ✦ I am a multishipper, I enjoy Bruce centered ships, I love anything that isn't batcest or minor x adult. 
+<table>
+<tr>
+<td width="50%" valign="top">
 
-✦ I am autistic, I may struggle to understand social cues, I have a hard time differentiating joking and serious, so if I get offended, I simply didn't realize you were joking. So please be patient :) 
+<h3><i>♡ About me</i></h3>
 
-✦ I can get extremely passionate over subjects I'm hyperfixated on, when I'm talking about a head canon or something I might come off as very passionate or aggressive, I'm not trying to be!
+✦ I am a multishipper, I enjoy Bruce-centered ships, and I love anything that isn't batcest or minor x adult.
 
-✦ I block liberally. 
+✦ I am autistic, and I may struggle to understand social cues. I have a hard time differentiating joking and serious, so if I get offended, I simply didn't realize you were joking. Please be patient :)
 
-✦ I am passionate about politics, if you disagree with something I think is a basic human right then you're being blocked and hexed.
+✦ I can get extremely passionate over subjects I'm hyperfixated on. When I'm talking about a headcanon or something, I might come off as very passionate or aggressive. I'm not trying to be!
 
-✦ I can (and will) talk about Batman for hours. If you have an issue with it then block me.
+✦ I block liberally.
 
-✦  I don't kin with Bruce despite also sometimes going by Bruce, the name just came naturally from a lot of my mutuals because I'm always as a Bruce pony and I like it!!
+✦ I am passionate about politics. If you disagree with something I think is a basic human right, you're being blocked and hexed.
 
-✦ I'm very nice! PLEASE come and talk to me or just sit next to me or cuddle on ponytown, if you're respectful and not in my DNI list then I will love you.
+✦ I can (and will) talk about Batman for hours. If you have an issue with it, then block me.
+
+✦ I don't kin with Bruce despite also sometimes going by Bruce. The name just came naturally from a lot of my mutuals because I'm always a Bruce pony and I like it!!
+
+✦ I'm very nice! PLEASE come and talk to me or just sit next to me or cuddle on Ponytown. If you're respectful and not in my DNI list, then I will love you.
 
 </td>
 <td width="50%" valign="top">
@@ -90,21 +95,19 @@ I spend a lot of my time reading, drawing, writing, listening to music, and talk
 
 ✦ People who harass others over fictional preferences.
 
-✦ Please respect my boundaries and don't pressure me into interactions. 
+✦ Please respect my boundaries and don't pressure me into interactions.
 
-✦ I'm not a people pleaser, if I find you rude, even if you don't meet my DNI criteria, if you're passive aggressive or anything I WILL confront you. I am perfectly willing to work out our differences like mature human beings but just don't be a bitch on purpose.
+✦ I'm not a people pleaser. If I find you rude, even if you don't meet my DNI criteria, if you're passive aggressive or anything, I WILL confront you. I am perfectly willing to work out our differences like mature human beings, but just don't be a bitch on purpose.
 
-<h3><i>♡ please remember</i></h3>
+<h3><i>♡ Please remember</i></h3>
 
-I'm not always active or available to talk. Please don't take delayed replies personally! I'm off tab A LOT. I can be a busy person, if I don't answer you I'm likely not ignoring you I'm just AFK, send me a whisper! And be respectful :> 
+I'm not always active or available to talk. Please don't take delayed replies personally! I'm off tab A LOT. I can be a busy person. If I don't answer you, I'm likely not ignoring you, I'm just AFK. Send me a whisper!
 
 </td>
 </tr>
 </table>
 
-<hr>
-
-<p align="center"><i>thank you, and be nice. ♡</i></p>
- -->
-
 </details>
+
+
+
