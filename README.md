@@ -10,8 +10,7 @@ personal corner of the internet ♡.
 <img src="https://github.com/kanetwoelectricboogaloo-sys/kanetwoelectricboogaloo-sys/blob/main/bruce%20wayne%20(2).jpg?raw=true" width="150">
 </td>
 
-IDK HOW TO MAKE THIS IMAGE SMALLER
-
+bwababababa
 </td>
 </tr>
 </table>
