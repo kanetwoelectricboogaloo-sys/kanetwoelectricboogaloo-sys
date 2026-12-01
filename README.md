@@ -29,22 +29,17 @@ she/her/he/him/any · [adult]
 
 HI :) My name is Vera, Bruce, or Cass. This is just a fun little about me.
 
-I spend a lot of my time reading, drawing, writing, listening to music, and talking about fictional characters.
+I'm big into DC right now! specifically Bruce Wayne. 
 
-<h4>✦ INTERESTS</h4>
+I'm American, I speak English and SOME Russian, I'm good but not fluent! I'm single but not really interesting in online relationships unless I really like someone. So please, if I don't know you in real life don't try and like get with me or some shit unless I know you well (I've had too many bad online dating experiences to do any of that again.) 
 
-- DC Comics
-- SPECIFICALLY Bruce Wayne, I'm obsessed
-- history
-- Music & alternative culture
-- Character studies and fanfiction
+I like to talk about anything comics, I'm a hard core feminist but not a TERF, I love trans people. If you come off even slightly misogynistic then I'm blocking you. 
 
-<h4>✦ CURRENTLY INTO</h4>
+I might make a suggestive or flirtatious joke often but I'm almost never serious.
 
-- [Blink-182]
-- [Ayesha Erotica]
--  [2022 The Batman]
-- [anything Bruce Wayne]
+Mostly hyperfixated on DC but I also love talking about history and alternative fashion/music/politics.
+
+Please press the read more thingy mabob before friending me as that is where I lay out my DNI and interests and everything.
 
 </td>
 </tr>
