@@ -7,7 +7,7 @@ personal corner of the internet ♡.
 <table>
 <tr>
 <td width="38%" valign="top">
-<img src="https://github.com/kanetwoelectricboogaloo-sys/BRUCIEWOOSIE/blob/main/bruce%20wayne%20(2).jpg?raw=true" width="100%" 
+<img src="file:///C:/Users/kanet/Downloads/This%20man%20cannot%20be%20Bruce%20Wayne!%20%20%20%20%20He%20is%20way%20too%20cute!.jpg" width="100%" 
 
 IDK HOW TO MAKE THIS IMAGE SMALLER
 
