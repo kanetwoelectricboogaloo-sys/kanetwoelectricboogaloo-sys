@@ -11,53 +11,6 @@ personal corner of the internet ♡.
 
 I don't want to put another image here.
 blahblahblahblah this is an empty space
-<h3><i>♡ READ BEFORE INTERACTING</i></h3>
-
-<details>
-<summary><b>♡ ABOUT ME & DNI — click to expand</b></summary>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3><i>♡ About me</i></h3>
-
-✦ I am a multishipper, I enjoy Bruce-centered ships, and I love anything that isn't batcest or minor x adult.
-
-✦ I am autistic, and I may struggle to understand social cues. I have a hard time differentiating joking and serious, so if I get offended, I simply didn't realize you were joking. Please be patient :)
-
-✦ I can get extremely passionate over subjects I'm hyperfixated on. When I'm talking about a headcanon or something, I might come off as very passionate or aggressive. I'm not trying to be!
-
-✦ I block liberally.
-
-✦ I am passionate about politics. If you disagree with something I think is a basic human right, you're being blocked and hexed.
-
-✦ I can (and will) talk about Batman for hours. If you have an issue with it, then block me.
-
-✦ I don't kin with Bruce despite also sometimes going by Bruce. The name just came naturally from a lot of my mutuals because I'm always a Bruce pony and I like it!!
-
-✦ I'm very nice! PLEASE come and talk to me or just sit next to me or cuddle on Ponytown. If you're respectful and not in my DNI list, then I will love you.
-
-</td>
-<td width="50%" valign="top">
-
-<h3><i>♡ DNI / boundaries</i></h3>
-
-✦ Basic DNI criteria.
-
-✦ Bigotry, racism, homophobia, ableism, transphobia, etc.
-
-✦ Pro-shippers who defend real-world abuse.
-
-✦ People who harass others over fictional preferences.
-
-✦ Please respect my boundaries and don't pressure me into interactions.
-
-✦ I'm not a people pleaser. If I find you rude, even if you don't meet my DNI criteria, if you're passive aggressive or anything, I WILL confront you. I am perfectly willing to work out our differences like mature human beings, but just don't be a bitch on purpose.
-
-<h3><i>♡ Please remember</i></h3>
-
-I'm not always active or available to talk. Please don't take delayed replies personally! I'm off tab A LOT. I can be a busy person. If I don't answer you, I'm likely not ignoring you, I'm just AFK. Send me a whisper!
 
 </td>
 </tr>
@@ -106,6 +59,53 @@ I spend a lot of my time reading, drawing, writing, listening to music, and talk
 </p>
 
 ---
+<h3><i>♡ READ BEFORE INTERACTING</i></h3>
+
+<details>
+<summary><b>♡ ABOUT ME & DNI — click to expand</b></summary>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3><i>♡ About me</i></h3>
+
+✦ I am a multishipper, I enjoy Bruce-centered ships, and I love anything that isn't batcest or minor x adult.
+
+✦ I am autistic, and I may struggle to understand social cues. I have a hard time differentiating joking and serious, so if I get offended, I simply didn't realize you were joking. Please be patient :)
+
+✦ I can get extremely passionate over subjects I'm hyperfixated on. When I'm talking about a headcanon or something, I might come off as very passionate or aggressive. I'm not trying to be!
+
+✦ I block liberally.
+
+✦ I am passionate about politics. If you disagree with something I think is a basic human right, you're being blocked and hexed.
+
+✦ I can (and will) talk about Batman for hours. If you have an issue with it, then block me.
+
+✦ I don't kin with Bruce despite also sometimes going by Bruce. The name just came naturally from a lot of my mutuals because I'm always a Bruce pony and I like it!!
+
+✦ I'm very nice! PLEASE come and talk to me or just sit next to me or cuddle on Ponytown. If you're respectful and not in my DNI list, then I will love you.
+
+</td>
+<td width="50%" valign="top">
+
+<h3><i>♡ DNI / boundaries</i></h3>
+
+✦ Basic DNI criteria.
+
+✦ Bigotry, racism, homophobia, ableism, transphobia, etc.
+
+✦ Pro-shippers who defend real-world abuse.
+
+✦ People who harass others over fictional preferences.
+
+✦ Please respect my boundaries and don't pressure me into interactions.
+
+✦ I'm not a people pleaser. If I find you rude, even if you don't meet my DNI criteria, if you're passive aggressive or anything, I WILL confront you. I am perfectly willing to work out our differences like mature human beings, but just don't be a bitch on purpose.
+
+<h3><i>♡ Please remember</i></h3>
+
+I'm not always active or available to talk. Please don't take delayed replies personally! I'm off tab A LOT. I can be a busy person. If I don't answer you, I'm likely not ignoring you, I'm just AFK. Send me a whisper!
 
 <hr>
 
