@@ -7,7 +7,7 @@ personal corner of the internet ♡.
 <table>
 <tr>
 <td width="38%" valign="top">
-<img src="images/profile.jpg" width="100%" alt="Profile artwork">
+<img src="https://github.com/kanetwoelectricboogaloo-sys/BRUCIEWOOSIE/blob/main/bruce%20wayne%20(2).jpg?raw=true" width="100%" alt="Profile artwork">
 </td>
 <td width="62%" valign="top">
 
