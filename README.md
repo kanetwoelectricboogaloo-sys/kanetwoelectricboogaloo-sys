@@ -11,55 +11,6 @@ personal corner of the internet ♡.
 
 I don't want to put another image here.
 blahblahblahblah this is an empty space
- 
-
-</td>
-<td width="62%" valign="top">
-
-<h3><i>♡ a little about me :) </i></h3>
-
-**vera / bruce / cassie**
-
-she/her/he/him/any · [adult]
-
-HI :) My name is Vera, Bruce, or Cass. This is just a fun little about me.
-
-I spend a lot of my time reading, drawing, writing, listening to music, and talking about fictional characters.
-
-<h4>✦ INTERESTS</h4>
-
-- DC Comics
-- SPECIFICALLY Bruce Wayne, I'm obsessed
-- history
-- Music & alternative culture
-- Character studies and fanfiction
-
-<h4>✦ CURRENTLY INTO</h4>
-
-- [Blink-182]
-- [Ayesha Erotica]
--  [2022 The Batman]
-- [anything Bruce Wayne]
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-<img src="images/stamp-1.gif" width="100">
-<img src="images/stamp-2.gif" width="100">
-<img src="images/stamp-3.gif" width="100">
-<img src="images/blinkie.gif" width="100">
-</p>
-
----
-
-<hr>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
 <h3><i>♡ READ BEFORE INTERACTING</i></h3>
 
 <details>
@@ -113,6 +64,56 @@ I'm not always active or available to talk. Please don't take delayed replies pe
 </table>
 
 </details>
+ 
+
+</td>
+<td width="62%" valign="top">
+
+<h3><i>♡ a little about me :) </i></h3>
+
+**vera / bruce / cassie**
+
+she/her/he/him/any · [adult]
+
+HI :) My name is Vera, Bruce, or Cass. This is just a fun little about me.
+
+I spend a lot of my time reading, drawing, writing, listening to music, and talking about fictional characters.
+
+<h4>✦ INTERESTS</h4>
+
+- DC Comics
+- SPECIFICALLY Bruce Wayne, I'm obsessed
+- history
+- Music & alternative culture
+- Character studies and fanfiction
+
+<h4>✦ CURRENTLY INTO</h4>
+
+- [Blink-182]
+- [Ayesha Erotica]
+-  [2022 The Batman]
+- [anything Bruce Wayne]
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+<img src="images/stamp-1.gif" width="100">
+<img src="images/stamp-2.gif" width="100">
+<img src="images/stamp-3.gif" width="100">
+<img src="images/blinkie.gif" width="100">
+</p>
+
+---
+
+<hr>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+
 
 
 
