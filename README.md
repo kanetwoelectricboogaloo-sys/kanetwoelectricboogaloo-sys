@@ -7,7 +7,9 @@ personal corner of the internet ♡.
 <table>
 <tr>
 <td width="38%" valign="top">
-<img src="https://github.com/kanetwoelectricboogaloo-sys/BRUCIEWOOSIE/blob/main/bruce%20wayne%20(2).jpg?raw=true" width="100%" alt="Profile artwork">
+<img src="https://github.com/kanetwoelectricboogaloo-sys/BRUCIEWOOSIE/blob/main/bruce%20wayne%20(2).jpg?raw=true" width="100%" 
+ <img src="https://github.com/kanetwoelectricboogaloo-sys/BRUCIEWOOSIE/blob/main/tumblr_304e0074f90e5eb70ef28cf4f287a26a_2432265c_1280.png?raw=true" width="100%">
+ alt="Profile artwork">
 </td>
 <td width="62%" valign="top">
 
