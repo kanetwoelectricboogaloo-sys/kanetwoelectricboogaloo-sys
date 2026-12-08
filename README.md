@@ -76,7 +76,7 @@ Please press the read more thingy mabob before friending me as that is where I l
 
 ✦ I can (and will) talk about Batman for hours. If you have an issue with it, then block me.
 
-✦ I don't kin with Bruce despite also sometimes going by Bruce. The name just came naturally from a lot of my mutuals because I'm always a Bruce pony and I like it!!
+✦ I have a relationship similar to kinning with Bruce however not the same.
 
 ✦ I'm very nice! PLEASE come and talk to me or just sit next to me or cuddle on Ponytown. If you're respectful and not in my DNI list, then I will love you.
 
