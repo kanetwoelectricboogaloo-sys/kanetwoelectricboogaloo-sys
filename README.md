@@ -29,6 +29,8 @@ she/her/he/him/any · [adult]
 
 HI :) My name is Vera, Bruce, or Cass. This is just a fun little about me.
 
+I’m currently going through some stuff so I may not be the most responsive or talkative person. you can still come talk to me though :) 
+
 I'm big into DC right now! specifically Bruce Wayne. 
 
 I'm American, I speak English and SOME Russian, I'm good but not fluent! I'm single but not really interested in online relationships unless I really like someone. So please, if I don't know you in real life don't try and like get with me or some shit unless I know you well (I've had too many bad online dating experiences to do any of that again.) 
