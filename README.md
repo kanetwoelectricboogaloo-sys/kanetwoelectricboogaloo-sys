@@ -36,7 +36,7 @@ I'm big into DC right now! specifically Bruce Wayne.
 
 interact kindly and with caution please as I said I’m having a particularly difficult time and am extra sensitive and easily riled up. I’m already exhausted 24/7 and come to spaces like ponytown to see my friends and exist peacefully.
 
-if you’re a Bruce badger DNI, please don’t bash Bruce around me. I attach my own identity to him and take insults about him personally, I’ll block you but if you’re directly tire to me I could get aggressive or defensive so please move respectful and patient.
+if you’re a Bruce basher DNI, please don’t bash Bruce around me. I attach my own identity to him and take insults about him personally, I’ll block you but if you’re directly tire to me I could get aggressive or defensive so please move respectful and patient.
 
  I'm a hard core feminist but not a TERF, I love trans people. If you come off even slightly misogynistic then I'm blocking you. 
 
