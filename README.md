@@ -23,17 +23,20 @@ bwababababa
 
 <h3><i>♡ a little about me :) </i></h3>
 
-**vera / bruce / cassie**
+**you can call me brucie or Bruce**
 
 she/her/he/him/any · [adult]
 
-HI :) My name is Vera, Bruce, or Cass. This is just a fun little about me.
+HI :) My name is Brucie.
 
-I’m currently going through some stuff so I may not be the most responsive or talkative person. you can still come talk to me though :) 
+I’m currently going through some stuff so I may not be the most responsive or talkative person if we’re not close friends. you can still come talk to me though, please do as long as you’re kind. :) 
 
 I'm big into DC right now! specifically Bruce Wayne. 
 
-I'm American, I speak English and SOME Russian, I'm good but not fluent! I'm single but not really interested in online relationships unless I really like someone. So please, if I don't know you in real life don't try and like get with me or some shit unless I know you well (I've had too many bad online dating experiences to do any of that again.) 
+
+interact kindly and with caution please as I said I’m having a particularly difficult time and am extra sensitive and easily riled up. I’m already exhausted 24/7 and come to spaces like ponytown to see my friends and exist peacefully.
+
+if you’re a Bruce badger DNI, please don’t bash Bruce around me. I attach my own identity to him and take insults about him personally, I’ll block you but if you’re directly tire to me I could get aggressive or defensive so please move respectful and patient.
 
  I'm a hard core feminist but not a TERF, I love trans people. If you come off even slightly misogynistic then I'm blocking you. 
 
